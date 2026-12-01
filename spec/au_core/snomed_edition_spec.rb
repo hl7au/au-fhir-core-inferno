@@ -7,8 +7,6 @@ RSpec.describe 'Validator SNOMED CT edition' do
     validations
     au_core_v100
     au_core_v200
-    au_core_v210_draft
-    au_core_v300_ballot1
     au_core_v300_preview1
   ].freeze
 
