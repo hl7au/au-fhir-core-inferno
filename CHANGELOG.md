@@ -1,3 +1,8 @@
+# Unreleased
+* Add a suite for AU Core 3.0.0-preview1 (`au_core_v300_preview1`), validating against
+  `hl7.fhir.au.core#3.0.0-preview1`. It adds MedicationDispense `_include=MedicationDispense:medication`
+  tests for the new SHOULD in the responder CapabilityStatement.
+
 # 1.4.7
 * Select the Australian SNOMED CT edition for validation in every kit-owned suite
   (v2.0.0, v2.1.0-draft and the validations suite join v1.0.0 and v3.0.0-ballot1).
