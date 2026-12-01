@@ -1,0 +1,66 @@
+{
+  "ig": {
+    "version": "3.0.0-preview1",
+    "link": "https://hl7.org.au/fhir/core/3.0.0-preview1/index.html",
+    "package_archive_path": "lib/au_core_test_kit/igs/3.0.0-preview1.tgz"
+  },
+  "suite": {},
+  "configs": {
+    "generic": {
+      "rewrite_profile_url": {
+        "http://hl7.org.au/fhir/StructureDefinition/au-specimen": "http://hl7.org.au/fhir/StructureDefinition/au-specimen"
+      }
+    },
+    "profiles": {
+      "http://hl7.org.au/fhir/core/StructureDefinition/au-core-waistcircum": {
+        "exclude_slices_from_must_support": [
+          "Observation.value[x]:valueCodeableConcept",
+          "Observation.value[x]:valueString",
+          "Observation.value[x]:valueBoolean",
+          "Observation.value[x]:valueInteger",
+          "Observation.value[x]:valueRange",
+          "Observation.value[x]:valueRatio",
+          "Observation.value[x]:valueSampledData",
+          "Observation.value[x]:valueTime",
+          "Observation.value[x]:valueDateTime",
+          "Observation.value[x]:valuePeriod"
+        ]
+      }
+    },
+    "resources": {
+      "DiagnosticReport": {
+        "skip_generation": false
+      },
+      "Endpoint": {
+        "first_class_profile": "read"
+      },
+      "MedicationDispense": {
+        "extra_searches": [
+          {
+            "names": [
+              "patient"
+            ],
+            "type": "include",
+            "param": "MedicationDispense:medication",
+            "target_resource": "Medication",
+            "paths": [
+              "medicationReference"
+            ]
+          },
+          {
+            "names": [
+              "patient",
+              "status"
+            ],
+            "type": "include",
+            "param": "MedicationDispense:medication",
+            "target_resource": "Medication",
+            "paths": [
+              "medicationReference"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
