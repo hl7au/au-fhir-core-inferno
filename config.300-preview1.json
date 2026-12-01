@@ -12,6 +12,18 @@
       }
     },
     "profiles": {
+      "http://hl7.org.au/fhir/core/StructureDefinition/au-core-bloodpressure": {
+        "exclude_elements_from_must_support": [
+          "component:SystolicBP.value[x]:valueQuantity.value",
+          "component:SystolicBP.value[x]:valueQuantity.unit",
+          "component:SystolicBP.value[x]:valueQuantity.system",
+          "component:SystolicBP.value[x]:valueQuantity.code",
+          "component:DiastolicBP.value[x]:valueQuantity.value",
+          "component:DiastolicBP.value[x]:valueQuantity.unit",
+          "component:DiastolicBP.value[x]:valueQuantity.system",
+          "component:DiastolicBP.value[x]:valueQuantity.code"
+        ]
+      },
       "http://hl7.org.au/fhir/core/StructureDefinition/au-core-waistcircum": {
         "exclude_slices_from_must_support": [
           "Observation.value[x]:valueCodeableConcept",
