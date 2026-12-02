@@ -1,4 +1,4 @@
-# Unreleased
+# 1.5.0
 * Add a suite for AU Core 3.0.0-preview1 (`au_core_v300_preview1`), validating against
   `hl7.fhir.au.core#3.0.0-preview1`. It adds MedicationDispense `_include=MedicationDispense:medication`
   tests for the new SHOULD in the responder CapabilityStatement.
@@ -6,6 +6,9 @@
   (`au_core_v300_ballot1`) suites. The kit now ships the milestone releases (v1.0.0,
   v2.0.0) and the latest release (v3.0.0-preview1). This is a breaking change: sessions
   saved on the removed suites no longer load.
+* Host applications must pin inferno_suite_generator at c6d1a90 or later: the
+  v3.0.0-preview1 suite requires its `utils/validation_message_overrides`. The kit is
+  developed against 9aff974 on Ruby 3.3.12 (#326).
 
 # 1.4.7
 * Select the Australian SNOMED CT edition for validation in every kit-owned suite
